@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Tirzepatide Gold Rush: How Google Ads Tell the Story of America's Weight Loss Obsession</title>
+    <meta name="description" content="An analysis of paid search advertising data from March 2022 through February 2026 reveals how tirzepatide went from research chemical to consumer commodity.">
+    <meta property="og:title" content="The Tirzepatide Gold Rush">
+    <meta property="og:description" content="How Google Ads tell the story of America's weight loss obsession. An analysis of 4 years of paid search data.">
+    <meta property="og:type" content="article">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --serif: 'Source Serif 4', Georgia, serif;
+            --display: 'Playfair Display', Georgia, serif;
+            --sans: 'Inter', -apple-system, sans-serif;
+            --black: #121212;
+            --dark-gray: #333;
+            --medium-gray: #666;
+            --light-gray: #e2e2e2;
+            --bg: #faf9f6;
+            --accent: #567;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: var(--serif);
+            background: var(--bg);
+            color: var(--black);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .header-rule {
+            border: none;
+            border-top: 3px double var(--black);
+            margin: 0;
+        }
+
+        .site-header {
+            text-align: center;
+            padding: 20px 0 16px;
+            border-bottom: 1px solid var(--light-gray);
+        }
+
+        .site-header span {
+            font-family: var(--sans);
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--medium-gray);
+        }
+
+        article {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+
+        .article-meta {
+            text-align: center;
+            margin-bottom: 8px;
+        }
+
+        .article-meta .section-label {
+            font-family: var(--sans);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        h1 {
+            font-family: var(--display);
+            font-size: clamp(32px, 5vw, 48px);
+            font-weight: 700;
+            line-height: 1.15;
+            text-align: center;
+            margin: 16px 0;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            font-family: var(--serif);
+            font-size: 20px;
+            font-style: italic;
+            text-align: center;
+            color: var(--dark-gray);
+            margin-bottom: 24px;
+            line-height: 1.5;
+        }
+
+        .byline {
+            text-align: center;
+            font-family: var(--sans);
+            font-size: 14px;
+            color: var(--medium-gray);
+            padding-bottom: 32px;
+            border-bottom: 1px solid var(--light-gray);
+            margin-bottom: 32px;
+        }
+
+        .dropcap::first-letter {
+            font-family: var(--display);
+            float: left;
+            font-size: 68px;
+            line-height: 56px;
+            padding-top: 6px;
+            padding-right: 10px;
+            padding-left: 0;
+            font-weight: 700;
+            color: var(--black);
+        }
+
+        p {
+            font-size: 19px;
+            margin-bottom: 20px;
+            color: var(--dark-gray);
+        }
+
+        h2 {
+            font-family: var(--display);
+            font-size: 28px;
+            font-weight: 700;
+            margin: 48px 0 20px;
+            color: var(--black);
+            line-height: 1.3;
+        }
+
+        h3 {
+            font-family: var(--sans);
+            font-size: 15px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin: 36px 0 16px;
+            color: var(--accent);
+        }
+
+        .pullquote {
+            border-top: 2px solid var(--black);
+            border-bottom: 2px solid var(--black);
+            padding: 24px 0;
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .pullquote p {
+            font-family: var(--display);
+            font-size: 24px;
+            font-style: italic;
+            line-height: 1.4;
+            color: var(--black);
+            margin: 0;
+        }
+
+        .timeline {
+            background: #f0efec;
+            border-left: 3px solid var(--black);
+            padding: 24px 28px;
+            margin: 32px 0;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .timeline p {
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+
+        .timeline p:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline strong {
+            color: var(--black);
+        }
+
+        .era-block {
+            margin: 32px 0;
+            padding: 24px 0;
+            border-top: 1px solid var(--light-gray);
+        }
+
+        .era-block .era-label {
+            font-family: var(--sans);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        .era-block h3 {
+            font-family: var(--display);
+            font-size: 22px;
+            text-transform: none;
+            letter-spacing: 0;
+            margin: 0 0 12px;
+            color: var(--black);
+        }
+
+        .era-block p {
+            font-size: 18px;
+        }
+
+        .ad-quote {
+            font-family: var(--sans);
+            font-size: 14px;
+            background: #f0efec;
+            padding: 12px 16px;
+            margin: 16px 0;
+            border-radius: 4px;
+            color: var(--dark-gray);
+            line-height: 1.5;
+        }
+
+        .ad-quote .source {
+            display: block;
+            margin-top: 6px;
+            font-size: 12px;
+            color: var(--medium-gray);
+        }
+
+        .section-break {
+            text-align: center;
+            margin: 40px 0;
+            font-size: 18px;
+            color: var(--medium-gray);
+            letter-spacing: 8px;
+        }
+
+        .endnote {
+            font-size: 15px;
+            font-style: italic;
+            color: var(--medium-gray);
+            border-top: 1px solid var(--light-gray);
+            padding-top: 24px;
+            margin-top: 48px;
+        }
+
+        @media (max-width: 600px) {
+            article { padding: 24px 20px 60px; }
+            p { font-size: 17px; }
+            .pullquote p { font-size: 20px; }
+            .dropcap::first-letter { font-size: 56px; line-height: 48px; }
+        }
+    </style>
+</head>
+<body>
+    <hr class="header-rule">
+    <div class="site-header">
+        <span>Analysis</span>
+    </div>
+
+    <article>
+        <div class="article-meta">
+            <span class="section-label">Digital Advertising</span>
+        </div>
+
+        <h1>The Tirzepatide Gold Rush: How Google Ads Tell the Story of America's Weight Loss Obsession</h1>
+
+        <p class="subtitle">An analysis of paid search advertising data from March 2022 through February 2026</p>
+
+        <div class="byline">February 2026</div>
+
+        <p class="dropcap">When Eli Lilly's tirzepatide first appeared in Google search ads in early 2022, the only companies bidding on the keyword were chemical suppliers hawking research-grade peptides to laboratories. ChemicalBook, a Chinese chemical marketplace, held the top ad position. TargetMol promoted "HPLC & NMR certified" purity. The molecule was a commodity for scientists, not consumers.</p>
+
+        <p>Four years later, the same search term triggers a wall of ads from more than 50 competing telehealth startups, compounding pharmacies, affiliate comparison sites, and legacy publishers - all fighting to sell Americans weight loss injections at prices that have cratered from $395 a month to as low as $133.</p>
+
+        <p>The transformation, visible in granular advertising data spanning nearly four years, offers a remarkably clear window into how a pharmaceutical product becomes a consumer commodity - and how an entire industry materializes around it in real time.</p>
+
+        <h2>The Biggest Shift: From Pharma to Marketplace</h2>
+
+        <p>The most striking development isn't any single advertiser. It's who now spends the most money.</p>
+
+        <p>In 2024, Eli Lilly dominated the tirzepatide search results with a roughly $2.1 million monthly ad budget, promoting its branded products through lilly.com. By February 2026, Lilly still spent $2.1 million - but it was no longer the biggest presence in the auction. Top10.com, a lead-generation comparison site, spent an estimated $15.7 million monthly across 166,600 keywords. ConsumerRating.org spent $3.7 million. Forbes.com, at $36.4 million in total monthly ad spend, ran ads with headlines like "Best & Worst Tirzepatide Picks - We Ranked Them All."</p>
+
+        <div class="pullquote">
+            <p>The keyword "tirzepatide" had become an affiliate marketing battleground. The companies spending the most money on these ads aren't selling medication at all - they're selling referrals.</p>
+        </div>
+
+        <h2>The Price Collapse</h2>
+
+        <p>The data traces a clear downward trajectory in consumer pricing, visible directly in ad copy:</p>
+
+        <div class="timeline">
+            <p><strong>May 2024:</strong> HenryMeds advertised tirzepatide at $349 per month (later $449). BloomMD charged $395. Ro.co offered $99 for the first month, then $145 ongoing.</p>
+            <p><strong>September 2024:</strong> MinuteMD entered with "No Gimmicks Just Great Pricing." Ivim Health began promoting compounded tirzepatide. Ro added a "$46 off First Month" deal.</p>
+            <p><strong>December 2024:</strong> VitaStir offered injections at $131. BrightMeds ran a $150 first-month promotion. Ro's entry price fell to $45.</p>
+            <p><strong>December 2025:</strong> NewSelf advertised "Any Dose $195 - No Memberships - No Fees." RemedyMeds offered $120 coupons. Multiple competitors clustered around $185.</p>
+            <p><strong>January 2026:</strong> NewSelf dropped to $175. DirectMeds hit $147. Medvi ran a "$149 January Deal." PriorityMeds locked pricing at $170 with a "No Price Increases Ever" guarantee.</p>
+            <p><strong>February 2026:</strong> Ivim Health reached $133 per month. PriorityMeds held at $170. The $45 entry-point model, pioneered by Ro, became standard.</p>
+        </div>
+
+        <p>In under two years, the advertised monthly cost of tirzepatide treatment fell by roughly 60 percent.</p>
+
+        <h2>Four Distinct Eras</h2>
+
+        <div class="era-block">
+            <p class="era-label">Era 1 - Early 2022</p>
+            <h3>The Molecule</h3>
+            <p>Three advertisers, all chemical suppliers. The top ad, from ChemicalBook, promoted "2,000,000 chemicals from 18,000 China manufacturers." Tirzepatide was a catalog item.</p>
+        </div>
+
+        <div class="era-block">
+            <p class="era-label">Era 2 - Mid 2022 to 2023</p>
+            <h3>The Brand Launch</h3>
+            <p>Lilly's Mounjaro.com took over the top position in June 2022 and held it for over a year. Every ad targeted healthcare providers: "HCPs: Find Dosing, Administration, Safety, and Coverage Information." The language was regulatory, and the call to action was professional.</p>
+            <div class="ad-quote">
+                "View Safety and Prescribing Info Including Boxed Warning. As Your Patient Starts On Mounjaro, Find Resources That May Help Their Experience."
+                <span class="source">- mounjaro.com, June 2022</span>
+            </div>
+            <p>One outlier appeared in December 2022: tirzepatidecolorado.com, a small operation with a $0 recorded budget, running copy that read "Get the generic Mounjaro. No dieting required. Feel full faster. Lose the weight." It was a preview of everything that followed.</p>
+        </div>
+
+        <div class="era-block">
+            <p class="era-label">Era 3 - 2024</p>
+            <h3>The Telehealth Invasion</h3>
+            <p>The number of advertisers multiplied. Ro.co entered with a $1.4 million monthly budget and a $99 starting price. LifeMD ($612,000 monthly budget) advertised "As Low As $65/month." Cedars-Sinai, a hospital system, ran ads for "Prescription Weight Loss" - a signal that established healthcare institutions saw demand worth capturing. By mid-2024, HenryMeds, BloomMD, AlanMeds, and Zeuss had all entered, each emphasizing convenience and price. "Overnight delivery" became a standard claim. "No insurance needed" appeared in nearly every ad.</p>
+        </div>
+
+        <div class="era-block">
+            <p class="era-label">Era 4 - Late 2025 to 2026</p>
+            <h3>The Commodity Market</h3>
+            <p>The search results became unrecognizable. On a single data pull from December 2025, the tirzepatide keyword showed ads from Lilly, Ro, Hims, Hers, CVS, VitaStir, IvimHealth, CitizenMeds, PriorityMeds, GoodLifeMeds, SkinnyRx, NewSelf, Medvi, DirectMeds, RemedyMeds, Forbes, Yahoo, top10.com, bestweightloss.io, bestweightlossmeds.io, best-weightloss-meds.com, and several others. By February 2026, the count had grown further, adding GimMe.care, IvyRx, JoeyMed, TrimRx, JoinPiper, Alchemy43, and VerifiedReviewPro.</p>
+        </div>
+
+        <h2>The Language Tells the Story</h2>
+
+        <p>The evolution of ad copy reveals how the market's assumptions about consumers changed.</p>
+
+        <p>In 2022, Lilly's ads assumed the searcher was a physician: "Getting Patients Started." By April 2024, LifeMD assumed the searcher was a potential patient: "Learn If Tirzepatide Is Right For You." By late 2025, advertisers assumed the searcher had already decided and was comparison shopping: "We Ranked Them All."</p>
+
+        <p>Trust claims escalated in direct proportion to market crowding. As dozens of unfamiliar pharmacy brands appeared, differentiation shifted from price to credibility. VitaStir claimed "#1 Brand for 15 years" and "100k+ Happy Patients." GalaGLP1 emphasized "Doctor-Trusted" and "$199 Flat Fee." PriorityMeds promised "No Price Increases Ever." HealthyMeWeightLoss led with a named physician: "Dr. Trupti Patel, a Double Board Certified Specialist with More Than 20 Years of Experience."</p>
+
+        <div class="pullquote">
+            <p>The most aggressive copy came from comparison and affiliate sites, which adopted the language of consumer product reviews rather than healthcare: "There's One Clear Winner 2026."</p>
+        </div>
+
+        <p>Several ads used dynamic keyword insertion - a Google Ads feature that automatically swaps in the user's search term - visible in the data as <code>{KeyWord}</code> placeholders. Ivim Health ran "Never worry about shortages or lose coverage with compounded {KeyWord} from Ivim!" TopProductReviews wrote "Achieve your weight goals faster with advanced {KeyWord} injectable therapy." The technique treats the drug name as interchangeable - a sign that these advertisers run identical campaigns across multiple GLP-1 keywords.</p>
+
+        <div class="section-break">* * *</div>
+
+        <h2>New Categories of Advertiser</h2>
+
+        <p>By early 2026, several advertiser types that didn't exist in 2024 had become prominent:</p>
+
+        <h3>Comparison and Affiliate Sites</h3>
+        <p>These now represent the largest ad budgets in the space. WebMD ($816,700 per month), Forbes ($36.4 million total), top10.com ($15.7 million), and consumerrating.org ($3.7 million) all run ads that funnel users to ranked lists of telehealth providers, earning referral fees on each conversion.</p>
+
+        <h3>Non-Injection Alternatives</h3>
+        <p>ColonBroom ($28,760 per month) advertised a berberine supplement with the angle "GLP-1 Booster: Weight Loss" and "Boost GLP-1 Naturally." Signos ($235,800 per month) promoted a continuous glucose monitor as a weight management tool. Everself ($18,210 per month) advertised gastric balloons: "Weight Loss Without Medication."</p>
+
+        <h3>Oral Tirzepatide</h3>
+        <p>SkinnyRx advertised "Introducing Tirzepatide Tablets" in December 2025. Sprout Health ran "Tirzepatide Without the Shot" in February 2026. GoodLifeMeds added "New: Oral Tirzepatide" to its sitelinks.</p>
+
+        <h3>International Entrants</h3>
+        <p>Pilot.com.au ($295 per month) and MyJuniper.com ($137 per month), both Australian telehealth companies, ran English-language ads promoting tirzepatide from AUD $199. ReceptOnline.se, a Swedish provider, briefly appeared with an ad in Swedish at 189 kronor.</p>
+
+        <h3>Consumer Health Brand Pivots</h3>
+        <p>Noom ($596,500 per month), previously a behavioral weight loss app, advertised "Tirzepatide GLP-1 Medication - From $69 per Month." CVS ($1.8 million per month) promoted MinuteClinic tirzepatide treatment plans. Hims ($1.45 million) and Hers ($1 million) - originally telehealth brands for hair loss and skin care - both became major tirzepatide advertisers.</p>
+
+        <h2>What the Data Doesn't Show</h2>
+
+        <p>The advertising data captures only what appears in Google search results for the keyword "tirzepatide." It doesn't reflect social media advertising, display campaigns, or ads running on branded terms like "Zepbound" or "Mounjaro" - where Lilly's spending would be far larger. The monthly budget figures are third-party estimates, not confirmed spend. Ad position and "top of page" percentages reflect sampling, not comprehensive measurement. And the data captures snapshots at specific months, not continuous tracking - advertiser presence between data points is inferred.</p>
+
+        <p>What the data does provide is a remarkably consistent narrative: a pharmaceutical product that moved from research catalog to consumer commodity in four years, creating an advertising ecosystem that now dwarfs the manufacturer's own spend, and a price war that shows no sign of finding a floor.</p>
+
+        <p class="endnote">This analysis is based on competitive search advertising data collected between March 2022 and February 2026. All ad copy, budget estimates, keyword counts, and advertiser details are drawn directly from the source dataset.</p>
+    </article>
+</body>
+</html>
